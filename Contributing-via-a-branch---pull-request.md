@@ -24,8 +24,6 @@ Fairly frequently, commit your work at the bottom. Write a relevant commit messa
 
 ![image2](images/write-commit-message.png)
 
-![image2](images/commit.png)
-
 When you are ready for your work to be incorporated, make a pull request. If you recently made a commit and you go back to the main page for the repository you will see something like this:
 
 ![image2](images/new-pull-request.png)
