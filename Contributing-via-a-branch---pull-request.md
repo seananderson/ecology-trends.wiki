@@ -22,7 +22,7 @@ Edit the file using the editor:
 
 Fairly frequently, commit your work at the bottom. Write a relevant commit message and click the button to make a commit.
 
-![image2](images/right-commit-message.png)
+![image2](images/write-commit-message.png)
 
 ![image2](images/commit.png)
 
@@ -32,8 +32,10 @@ When you are ready for your work to be incorporated, make a pull request. If you
 
 otherwise it may look like this:
 
-![image2](standard-full-request.png)
+![image2](standard-pull-request.png)
 
 Click the button to make a pull request, write a useful message if you have anything to say about it, and click the green button to finish the pull request:
 
 ![image](images/pull-request.png)
+
+If you want to come back to your edits before making a pull request, make sure you are editing the file on your branch. See the instructions and screen shot above. If you want to make more edits before I have merged your pull request, then continue editing in your same branch. If you want to make more edits after I have merged your full request, start a new branch an edit in that one. Then make another pull request whenever you are ready.
