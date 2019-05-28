@@ -42,9 +42,10 @@ If you want to come back to your edits before making a pull request, make sure y
 
 ### GitHub ninja tips:
 
-- Reference the issue number in any commits that contribute to that issue. E.g., for [this issue](https://github.com/seananderson/ecology-trends/issues/26) if I added `#26` anywhere in my commit message (surrounded by spaces) the not commit will get linked to from the issue automatically. This makes it easier to keep track of what edits are associated with which issues.
+- Reference the issue number in any commits that contribute to that issue. E.g., for [this issue](https://github.com/seananderson/ecology-trends/issues/26) if I added `#26` anywhere in my commit message (surrounded by spaces) then that commit will get linked to from the issue automatically. This makes it easier to keep track of which edits are associated with which issues.
 
-- Outside of the GitHub interface I can easily see all of your edits on a word-by-word basis. So don't worry, I can see exactly what you have changed.
+- Outside of the GitHub interface I can easily see all of your edits on a word-by-word basis. So don't worry, I can see exactly what you have changed and approve, reject, or edit your changes.
 
 - If you want to flag something for me to look at, add `FIXME` or `TODO` anywhere in the text.
 
+- Don't worry about the citations or figure references. Just do something sensible and I will fix them.
