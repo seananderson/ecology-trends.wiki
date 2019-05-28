@@ -37,3 +37,14 @@ Click the button to make a pull request, write a useful message if you have anyt
 ![image](images/pull-request.png)
 
 If you want to come back to your edits before making a pull request, make sure you are editing the file on your branch. See the instructions and screen shot above. If you want to make more edits before I have merged your pull request, then continue editing in your same branch. If you want to make more edits after I have merged your full request, start a new branch and edit in that one. Then make another pull request whenever you are ready.
+
+*Don't merge the pull request yourself.* I'll look at the edits, we can have some back-and-forth discussion if needed and make any additional edits, and then I'll merge it.
+
+### GitHub ninja tips:
+
+- Reference the issue number in any commits that contribute to that issue. E.g., for [this issue](https://github.com/seananderson/ecology-trends/issues/26) if I added `#26` anywhere in my commit message (surrounded by spaces) the not commit will get linked to from the issue automatically. This makes it easier to keep track of what edits are associated with which issues.
+
+- Outside of the GitHub interface I can easily see all of your edits on a word-by-word basis. So don't worry, I can see exactly what you have changed.
+
+- If you want to flag something for me to look at, add `FIXME` or `TODO` anywhere in the text.
+
