@@ -1,1 +1,1 @@
-Welcome to the ecology-trends wiki!
+[How do I edit the paper?](https://github.com/seananderson/ecology-trends/wiki/Contributing-via-a-branch---pull-request)
