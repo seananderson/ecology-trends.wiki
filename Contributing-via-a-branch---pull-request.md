@@ -1,3 +1,5 @@
+What do we need help with? See the [issue tracker](https://github.com/seananderson/ecology-trends/issues). 
+
 At this point it would be easiest for me if you worked in Git branches for your edits and then made pull requests when you want me to integrate them into the manuscript.
 
 If you know how to do this or want to learn how to do this in RStudio then great. Feel free to do that. Here's a very useful resource: https://happygitwithr.com/
