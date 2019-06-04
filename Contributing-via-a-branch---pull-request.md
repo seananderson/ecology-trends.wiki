@@ -22,7 +22,7 @@ You will know what branch you are on by looking near the top left of the main pa
 
 ![image2](images/my-branch.png)
 
-Here I am on the `sean-edits1` branch. If it said `master` then I be on the master branch. You want to be on your specific branch for edits. Don't touch the master branch.
+Here I am on the `sean-edits1` branch. If it said `master` then I would be on the master branch. You want to be on your specific branch for edits. Don't touch the master branch.
 
 Navigate to the file to edit on your new branch. `/text/ecograms.Rmd`
 
