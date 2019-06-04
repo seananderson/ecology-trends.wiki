@@ -8,7 +8,9 @@ Whether you are working locally, say with RStudio, or via the website as describ
 
 The simplest possible way to edit would be to just work through the GitHub website. To do that, follow these instructions:
 
-From the main repository page, click on the branch button and create a new branch with some relevant name:
+Start from the main repository page. You will be there if the URL in your browser is: `https://github.com/seananderson/ecology-trends`
+
+From that page, click on the branch button and create a new branch with some relevant name:
 
 ![image2](images/make-branch1.png)
 
